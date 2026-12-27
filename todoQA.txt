@@ -41,3 +41,6 @@ Situações: [fazer] [futuro] [resolvido dd/mm/aaaa] [rejeitado]
 14 [resolvido 21/11/2026] App incluído na Central de Aplicativos (categoria "Máquinas agrícolas e ensaios"). Falta ativar o GitHub Pages do repositório.
 15 [futuro] Salvar e abrir o projeto na nuvem MEGA da equipe, como nos outros apps.
 16 [futuro] Gerar o PDF direto (jsPDF) além da impressão do navegador.
+
+[resolvido — 27/12/2026] Curadoria de dez/2026: ícones SVG (Lucide) no lugar dos emojis em toda a tela, trocados na hora por js/icones.js; campos editáveis não são tocados; link de volta à Central de Aplicativos (da organização) no menu lateral.
+   QA: 51 testes ok; 9 telas sem erro.
