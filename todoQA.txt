@@ -44,3 +44,5 @@ Situações: [fazer] [futuro] [resolvido dd/mm/aaaa] [rejeitado]
 
 [resolvido — 27/12/2026] Curadoria de dez/2026: ícones SVG (Lucide) no lugar dos emojis em toda a tela, trocados na hora por js/icones.js; campos editáveis não são tocados; link de volta à Central de Aplicativos (da organização) no menu lateral.
    QA: 51 testes ok; 9 telas sem erro.
+
+28/12/2026 - Caixa "Atualizar versao" (ligada por padrão): mostra primeiro o essencial; o resto fica em "Mostrar tudo desta tela" e "Mais telas". Nenhum dado muda ao ligar ou desligar.
